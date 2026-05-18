@@ -1,0 +1,25 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Hero from '../components/Hero.astro';
+import AboutUs from '../components/AboutUs.astro';
+import MenuGrid from '../components/MenuGrid.astro';
+import Footer from '../components/Footer.astro';
+---
+<Layout title="WetagMT | Agencia Digital" description="WetagMT ofrece servicios digitales y desarrollo web para pequeñas y medianas empresas.">
+  <Navbar />
+  <main class="relative pt-24">
+    <Hero />
+    <AboutUs />
+    <MenuGrid />
+    <section id="contacto" class="py-24">
+      <div class="mx-auto max-w-5xl px-4 text-center md:px-6">
+        <p class="text-sm uppercase tracking-[0.3em] text-brand-accent">Contacto</p>
+        <h2 class="mt-4 text-3xl font-semibold text-white sm:text-4xl">Listos para llevar tu proyecto al siguiente nivel</h2>
+        <p class="mx-auto mt-4 max-w-2xl text-slate-300 leading-8">Escribe por WhatsApp y obtén una propuesta rápida, clara y con foco en resultados. Ofrecemos servicios diseñados para empresas que necesitan presencia digital profesional y rendimiento real.</p>
+        <a href="https://wa.me/56912345678" target="_blank" rel="noreferrer" class="mt-8 inline-flex rounded-full bg-brand-accent px-8 py-4 text-sm font-semibold text-slate-950 transition hover:-translate-y-1 hover:bg-white/90">Enviar mensaje</a>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Layout>

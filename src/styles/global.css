@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+:root {
+  --brand-primary: #2C9C7C;
+  --brand-dark: #164F3F;
+  --brand-accent: #44F2C1;
+  --brand-soft: #38C9A0;
+  --brand-surface: #0F172A;
+  --brand-muted: #94A3B8;
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply bg-slate-950 text-slate-100 antialiased min-h-screen;
+    font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+  }
+}
+
+@layer utilities {
+  .bg-brand-primary {
+    background-color: var(--brand-primary);
+  }
+  .bg-brand-primary-10 {
+    background-color: rgba(44, 156, 124, 0.1);
+  }
+  .bg-brand-primary-90 {
+    background-color: rgba(44, 156, 124, 0.9);
+  }
+  .bg-brand-accent {
+    background-color: var(--brand-accent);
+  }
+  .bg-brand-accent-10 {
+    background-color: rgba(68, 242, 193, 0.1);
+  }
+  .bg-brand-accent-15 {
+    background-color: rgba(68, 242, 193, 0.15);
+  }
+  .bg-brand-accent-20 {
+    background-color: rgba(68, 242, 193, 0.2);
+  }
+  .bg-brand-accent-90 {
+    background-color: rgba(68, 242, 193, 0.9);
+  }
+  .border-brand-accent {
+    border-color: var(--brand-accent);
+  }
+  .border-brand-accent-20 {
+    border-color: rgba(68, 242, 193, 0.2);
+  }
+  .border-brand-accent-40 {
+    border-color: rgba(68, 242, 193, 0.4);
+  }
+  .text-brand-accent {
+    color: var(--brand-accent);
+  }
+  .text-brand-soft {
+    color: var(--brand-soft);
+  }
+  .shadow-brand-accent-20 {
+    box-shadow: 0 20px 40px rgba(68, 242, 193, 0.2);
+  }
+  .shadow-brand-accent-10 {
+    box-shadow: 0 10px 20px rgba(68, 242, 193, 0.1);
+  }
+  .shadow-brand-accent-30 {
+    box-shadow: 0 30px 60px rgba(68, 242, 193, 0.3);
+  }
+
+  .animation-delay-100 {
+    animation-delay: 0.1s;
+  }
+  .animation-delay-200 {
+    animation-delay: 0.2s;
+  }
+  .animation-delay-300 {
+    animation-delay: 0.3s;
+  }
+  .animation-delay-400 {
+    animation-delay: 0.4s;
+  }
+  .animate-fade-in-up {
+    animation: fadeInUp 0.9s ease forwards;
+  }
+  .animate-blob {
+    animation: blob 8s infinite;
+  }
+
+  @keyframes fadeInUp {
+    0% {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes blob {
+    0%, 100% {
+      transform: translate(0px, 0px) scale(1);
+    }
+    33% {
+      transform: translate(20px, -10px) scale(1.05);
+    }
+    66% {
+      transform: translate(-20px, 10px) scale(0.95);
+    }
+  }
+}

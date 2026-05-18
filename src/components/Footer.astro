@@ -1,0 +1,42 @@
+---
+const year = new Date().getFullYear();
+---
+<footer class="border-t border-white/10 bg-slate-950/90 py-16">
+  <div class="mx-auto grid max-w-7xl gap-10 px-4 md:grid-cols-3 md:px-6">
+    <div class="space-y-4">
+      <div class="flex items-center gap-3">
+        <span class="inline-block h-10 w-10 rounded-xl bg-brand-primary"></span>
+        <div>
+          <p class="font-semibold text-white">WetagMT</p>
+          <p class="text-sm text-slate-400">Agencia de servicios digitales para PYMEs.</p>
+        </div>
+      </div>
+      <p class="text-slate-400">Diseño, desarrollo web y automatización para empresas que buscan crecer con presencia profesional.</p>
+      <div class="flex gap-3 text-slate-400">
+        <a href="#" aria-label="Instagram" class="transition hover:text-white">IG</a>
+        <a href="#" aria-label="LinkedIn" class="transition hover:text-white">LI</a>
+        <a href="#" aria-label="Facebook" class="transition hover:text-white">FB</a>
+      </div>
+    </div>
+    <div class="space-y-4">
+      <h3 class="text-sm font-semibold uppercase tracking-[0.3em] text-slate-400">Contacto</h3>
+      <address class="not-italic space-y-2 text-slate-300">
+        <p>WhatsApp: <a href="https://wa.me/56912345678" class="text-brand-accent hover:text-brand-primary">+56 9 1234 5678</a></p>
+        <p>Horario: Lun a Vie 09:00 - 18:00</p>
+        <p>Ubicación: Santiago, Chile</p>
+      </address>
+    </div>
+    <div class="space-y-4">
+      <h3 class="text-sm font-semibold uppercase tracking-[0.3em] text-slate-400">Enlaces</h3>
+      <ul class="space-y-3 text-slate-300">
+        <li><a href="/#inicio" class="transition hover:text-white">Inicio</a></li>
+        <li><a href="/#nosotros" class="transition hover:text-white">Nosotros</a></li>
+        <li><a href="/#menu" class="transition hover:text-white">Servicios</a></li>
+        <li><a href="/#contacto" class="transition hover:text-white">Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="mt-12 border-t border-white/10 pt-6 text-center text-sm text-slate-500">
+    <p>© {year} WetagMT. Todos los derechos reservados.</p>
+  </div>
+</footer>

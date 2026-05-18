@@ -1,0 +1,45 @@
+---
+import { getFeaturedMenus } from '../lib/db.js';
+const products = await getFeaturedMenus();
+---
+<section id="menu" class="py-24">
+  <div class="mx-auto max-w-7xl px-4 md:px-6">
+    <div class="mb-10 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+      <div>
+        <p class="text-sm uppercase tracking-[0.3em] text-brand-accent">Servicios destacados</p>
+        <h2 class="mt-3 text-3xl font-semibold text-white sm:text-4xl">Soluciones pensadas para crecer</h2>
+      </div>
+      <a href="/menu" class="inline-flex items-center justify-center rounded-full border border-brand-accent-20 bg-brand-primary-10 px-5 py-3 text-sm font-semibold text-brand-accent transition hover:-translate-y-1 hover:bg-brand-accent-15">Ver Menú Completo</a>
+    </div>
+
+    {products.length === 0 ? (
+      <div class="rounded-3xl border border-white/10 bg-slate-950/80 p-12 text-center text-slate-300">
+        No hay servicios destacados aún. Crea tus productos desde el panel administrativo para comenzar.
+      </div>
+    ) : (
+      <div class="grid gap-6 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+        {products.map((item) => (
+          <article class="group overflow-hidden rounded-[2rem] border border-white/10 bg-slate-950/80 shadow-2xl shadow-black/20 transition duration-300 hover:-translate-y-1">
+            <div class="relative overflow-hidden bg-slate-900">
+              {item.image ? (
+                <img src={item.image.startsWith('/') ? item.image : `/uploads/${item.image}`} alt={item.name} class="h-64 w-full object-cover transition duration-500 group-hover:scale-105" />
+              ) : (
+                <div class="flex h-64 items-center justify-center bg-slate-900 text-slate-500">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-14 w-14 opacity-70"><path fill="currentColor" d="M4 6h16v12H4z" opacity=".25"/><path fill="currentColor" d="M4 6l8 6 8-6v12H4z"/></svg>
+                </div>
+              )}
+              <span class="absolute right-4 top-4 rounded-full bg-brand-accent-90 px-4 py-2 text-sm font-semibold text-slate-950 shadow-lg shadow-brand-accent-20">${item.price.toFixed(2)}</span>
+            </div>
+            <div class="space-y-4 px-6 py-6">
+              <div>
+                <p class="text-xs uppercase tracking-[0.3em] text-brand-soft">{item.category_name || 'Servicio'}</p>
+                <h3 class="mt-2 text-2xl font-semibold text-white">{item.name}</h3>
+              </div>
+              <p class="text-slate-400">{item.description || 'Descripción breve del servicio que ayuda a validar la oferta y el valor al cliente.'}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+    )}
+  </div>
+</section>

@@ -1,0 +1,31 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="leftFace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#44F2C1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2C9C7C;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="rightFace" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2C9C7C;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#164F3F;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="topFace" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#44F2C1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#38C9A0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Cara izquierda (turquesa-verde) -->
+  <polygon points="30,50 30,90 60,105 60,65" fill="url(#leftFace)" stroke="#0F172A" stroke-width="1.5"/>
+  
+  <!-- Cara derecha (verde oscuro) -->
+  <polygon points="60,65 60,105 90,90 90,50" fill="url(#rightFace)" stroke="#0F172A" stroke-width="1.5"/>
+  
+  <!-- Cara superior (turquesa claro) -->
+  <polygon points="30,50 60,35 90,50 60,65" fill="url(#topFace)" stroke="#0F172A" stroke-width="1.5"/>
+  
+  <!-- Letra W blanca en cara izquierda -->
+  <text x="45" y="85" font-family="'Arial', sans-serif" font-size="32" font-weight="900" fill="white" text-anchor="middle">W</text>
+  
+  <!-- Letra G blanca en cara derecha -->
+  <text x="75" y="85" font-family="'Arial', sans-serif" font-size="32" font-weight="900" fill="white" text-anchor="middle">G</text>
+</svg>

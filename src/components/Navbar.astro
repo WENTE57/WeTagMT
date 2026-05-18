@@ -1,0 +1,38 @@
+---
+const currentPath = Astro.url.pathname;
+const isHome = currentPath === '/';
+const anchor = (id) => isHome ? `#${id}` : `/#${id}`;
+const whatsapp = 'https://wa.me/56912345678';
+---
+<header class="fixed top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-md border-b border-white/10">
+  <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 md:px-6">
+    <a href="/" class="flex items-center transition hover:opacity-80">
+      <img src="/logo.png" alt="WetagMT" style="width: 360px; height: 80px;" />
+    </a>
+
+    <nav class="hidden items-center gap-6 md:flex text-sm text-slate-200">
+      <a href={anchor('inicio')} class="transition hover:text-white">Inicio</a>
+      <a href={anchor('nosotros')} class="transition hover:text-white">Nosotros</a>
+      <a href={anchor('menu')} class="transition hover:text-white">Servicios</a>
+      <a href={anchor('contacto')} class="transition hover:text-white">Contacto</a>
+      <a href="/menu" class="rounded-full bg-brand-primary px-4 py-2 text-sm font-semibold text-slate-950 transition hover:-translate-y-0.5 hover:bg-brand-accent">Ver Menú</a>
+      <a href={whatsapp} target="_blank" rel="noreferrer" class="rounded-full border border-brand-accent px-4 py-2 text-sm font-semibold text-brand-accent transition hover:bg-brand-accent-10">WhatsApp</a>
+    </nav>
+
+    <button class="md:hidden rounded-full border border-white/10 bg-white/5 p-3 text-white" type="button" aria-label="Abrir menú" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+        <path fill-rule="evenodd" d="M3 5h14a1 1 0 010 2H3a1 1 0 010-2zm0 4h14a1 1 0 010 2H3a1 1 0 010-2zm0 4h14a1 1 0 010 2H3a1 1 0 010-2z" clip-rule="evenodd"/>
+      </svg>
+    </button>
+  </div>
+
+  <div id="mobile-menu" class="hidden border-t border-white/10 bg-slate-950/95 md:hidden">
+    <div class="space-y-3 px-4 py-4 text-sm text-slate-200">
+      <a href={anchor('inicio')} class="block transition hover:text-white">Inicio</a>
+      <a href={anchor('nosotros')} class="block transition hover:text-white">Nosotros</a>
+      <a href={anchor('menu')} class="block transition hover:text-white">Servicios</a>
+      <a href={anchor('contacto')} class="block transition hover:text-white">Contacto</a>
+      <a href={whatsapp} target="_blank" rel="noreferrer" class="block rounded-full bg-brand-primary px-4 py-2 text-center font-semibold text-slate-950 transition hover:bg-brand-accent">WhatsApp</a>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,24 @@
+{
+  "name": "wetagmt-site",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "start": "node ./dist/server/entry.mjs"
+  },
+  "dependencies": {
+    "@astrojs/node": "^10.1.1",
+    "@tailwindcss/vite": "^4.3.0",
+    "astro": "^6.3.3",
+    "better-sqlite3": "^12.10.0"
+  },
+  "devDependencies": {
+    "tailwindcss": "^4.3.0"
+  },
+  "overrides": {
+    "vite": "7.3.3"
+  }
+}
